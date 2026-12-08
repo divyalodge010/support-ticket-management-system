@@ -47,6 +47,8 @@ Admin Backend Features
 
 ## Project Structure
 
+
+```text
 Support-Ticket-Management-System/
 backend/
 ├── models/
@@ -76,13 +78,14 @@ backend/
 │ └── package.json
 ├── .gitignore
 └── README.md
+```
 
 ## Setup Instructions
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/divyalodge010/support-ticket-management-system
 cd Support-Ticket-Management-System
 ```
 
@@ -90,7 +93,7 @@ cd Support-Ticket-Management-System
 
 ```bash
 cd backend
-npm insatll
+npm install
 ```
 
 Create a `.env` file inside the backend folder:
